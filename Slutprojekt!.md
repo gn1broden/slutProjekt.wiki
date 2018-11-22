@@ -1,0 +1,1 @@
+Jag skulle göra en aktie app, men nu har det blivit en ÖL app, pga att jag hittade ett bättre api.
